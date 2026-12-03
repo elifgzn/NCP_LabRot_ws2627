@@ -436,7 +436,7 @@ FRAME_SIZE = 100
 FRAME_THICKNESS = 3
 
 # Noise parameters
-NOISE_SCALE = 40.0
+NOISE_SCALE = 60.0
 NOISE_SCALE_MULT = 10.0
 
 # Colors (PsychoPy -1 to 1 scale)
